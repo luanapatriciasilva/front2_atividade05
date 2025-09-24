@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios de JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #resultado {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            min-height: 100px;
+            background-color: #f9f9f9;
+            text-align: left;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>atividade lista 05</h1>
+   
+    <script>
+        // Função global para exibir resultados na página
+        function mostrarResultado(texto) {
+            document.getElementById('resultado').innerText = texto;
+        }
+    </script>
+    <!-- Carrega os arquivos JavaScript -->
+    <script src="exercicio1.js"></script>
+    <script src="exercicio2.js"></script>
+    <script src="exercicio3.js"></script>
+    <script src="exercicio4.js"></script>
+    <script src="exercicio4b.js"></script>
+    <script src="exercicio4b.js"></script>
+    <script src="exercicio5.js"></script>
+    <script src="exercicio6.js"></script>
+</body>
+</html>
+    <div id="resultado">Resultado aparecerá aqui...</div>
+    <button onclick="exercicio1()">Exercício 1 - População</button>
+    <button onclick="exercicio2()">Exercício 2 - Números Pares</button>
+    <button onclick="exercicio3()">Exercício 3 - Números Ímpares</button>
+    <button onclick="exercicio4()">Exercício 4 - Salário Fixo</button>
+    <button onclick="exercicio4b()">Exercício 4b - Salário Informado</button>
+    <button onclick="exercicio5()">Exercício 5 - Tabuada</button>
+    <button onclick="exercicio6()">Exercício 6 - Fatorial</button>
